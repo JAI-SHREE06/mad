@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">ReConnect AI</string>
+    <string name="report_missing_person">Report Missing Person</string>
+    <string name="full_name_required">Full Name *</string>
+    <string name="age_required">Age *</string>
+    <string name="gender">Gender</string>
+    <string name="description_required">Physical Description &amp; Clothing *</string>
+    <string name="location_required">Last Known Location *</string>
+    <string name="date_last_seen_required">Date Last Seen *</string>
+    <string name="contact_required">Emergency Contact *</string>
+    <string name="submit_report">Submit Report to AI Network</string>
+    <string name="analyzing_face">Analyzing face features with ML Kit...</string>
+    <string name="no_face_error">No clear face detected. Please provide a clear face photo.</string>
+    <string name="recent_photo_required">Recent Face Photograph *</string>
+    <string name="ai_biometrics_info">Used for AI Facial Biometrics &amp; Matching</string>
+    <string name="camera">Camera</string>
+    <string name="gallery">Gallery</string>
+    <string name="selected_photo">Selected Photo</string>
+
+    <string name="create_account">Create an Account</string>
+    <string name="join_community_info">Join the community to help identify and reunite families</string>
+    <string name="full_name">Full Name</string>
+    <string name="email_address">Email Address</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="passwords_dont_match">Passwords do not match.</string>
+    <string name="fill_all_fields">Please fill in all required fields.</string>
+    <string name="already_have_account">Already have an account? </string>
+    <string name="sign_in">Sign In</string>
+</resources>

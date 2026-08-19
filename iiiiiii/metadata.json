@@ -1,0 +1,6 @@
+{
+  "name": "ReConnect AI",
+  "description": "An AI-Powered Mobile Application for Missing Child & Missing Person Identification",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
